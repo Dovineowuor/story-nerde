@@ -1,0 +1,6 @@
+{
+  "name": "AI Themed Story Adventure",
+  "description": "An interactive storytelling game where users provide a theme, and AI generates an unfolding narrative with descriptive text, choices, and accompanying visual scenes.",
+  "requestFramePermissions": ["display-capture"],
+  "prompt": ""
+}
